@@ -15,9 +15,3 @@ or square composed of `1`s.
 - Dynamic memory allocation with proper cleanup
 - Input validation and error handling
 
----
-
-## Input File Format
-
-The input file must contain integers in the following format:
-
